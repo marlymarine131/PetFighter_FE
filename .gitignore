@@ -9,11 +9,10 @@
 [Mm]emoryCaptures/
 [Rr]ecordings/
 
-# Visual Studio / Rider / Cursor generated files
+# Visual Studio / Rider generated files
 .vs/
 .idea/
 .vscode/
-.cursor/
 *.csproj
 *.unityproj
 *.sln
